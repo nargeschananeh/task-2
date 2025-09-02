@@ -1,0 +1,90 @@
+.body {
+  background-color: white;
+  direction: rtl;
+  text-align: right;
+  margin: 0;
+  padding: 20px;
+}
+
+.vps-plan {
+  max-width: 360px;
+  background-color : #f9f9f9;
+  padding: 24px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+.plan-icon {
+  width: 60px;
+  height: 60px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  margin: auto;
+}
+
+.plan-title {
+  font-size: 22px;
+  font-weight: bold;
+  margin: 0;
+  color : black;
+
+}
+
+.plan-price {
+  font-size: 28px;
+  font-weight: bold;
+  color: #333333;
+  margin: 12px 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;  
+}
+
+.plan-features {
+  padding: 0;
+  margin: 20px 0;
+  text-align: right;
+}
+
+.tick {
+  color: #2196F3;
+  margin-left: 8px;
+}
+
+.order-button {
+  background-color: #e6f0ff;
+  color: #3366cc;
+  border-radius: 8px;
+  border: none;
+  padding: 12px 24px;
+  margin: 20px auto 0 auto;
+}
+
+.price-box {
+  display: flex;
+  align-items: start;
+  justify-content: center;
+}
+
+.price-number {
+  font-size: 64px;
+  font-weight: bold;
+}
+
+.price-labels {
+  display: flex;
+  flex-direction: column;
+  margin-right: 6px;
+  margin-top: 4px;
+}
+
+.price-unit {
+  font-size: 16px;
+  color: black;
+}
+
+.price-period {
+  font-size: 14px;
+  color: #1a2adf;
+}
